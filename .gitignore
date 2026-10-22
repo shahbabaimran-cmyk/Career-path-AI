@@ -29,3 +29,7 @@ htmlcov/
 .idea/
 .DS_Store
 Thumbs.db
+
+# MCP files
+
+.mcp.json

@@ -45,3 +45,26 @@ learning resources. Because the filename contains a hyphen, consumers must load
 it by path (for example with `importlib.util.spec_from_file_location`) rather
 than a dotted Python import. No end-to-end integration with
 `features/module1_f1.py` is implemented.
+
+## Study-time adaptation
+
+`module1-f4.py` exposes `StudyTimeAdaptationInput` and
+`adapt_roadmap_to_study_time`. The context takes a validated roadmap, the daily
+study minutes used as the basis for its current phase estimates, and the
+learner's new available minutes. Both minute values use the same 1–1440 range
+as `RoadmapGenerationInput.available_study_minutes_per_day`.
+
+The adapter scales each phase's `estimated_duration_days` by the ratio of
+previous to newly available daily minutes, rounds fractional days up, and keeps
+each estimate at least one day. It preserves roadmap content and identifiers.
+When at least one estimate changes, it increments the roadmap version, records
+the prior version, updates the generation time, and describes the new daily
+availability in `change_summary`. If no estimates change, it returns the
+existing roadmap without creating a version.
+
+The current shared output has no per-topic effort, daily schedule, or study-time
+baseline field. Callers must therefore retain and supply the prior daily
+minutes, and this feature adapts phase-level estimates only; it does not assign
+minutes to topics. The adapter does not alter competency adaptation and can be
+applied to its validated output as a separate step. Like the competency module,
+the hyphenated filename should be loaded by path rather than dotted import.

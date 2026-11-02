@@ -275,7 +275,6 @@ learning resources. It only plans from the data included in the input."""
                 ],
                 temperature=0.2,
                 max_tokens=6000,
-                response_format={"type": "json_object"},
             )
 
             response_text = response.choices[0].message.content
@@ -344,8 +343,8 @@ if __name__ == "__main__":
     result = generate_personalized_roadmap(
         career_goal="Frontend Web Developer",
         current_skills=["HTML", "CSS"],
-        current_skill_level=SkillLevel.BEGINNER,
-        available_study_minutes_per_day=80,
+        current_skill_level=SkillLevel.ADVANCED,
+        available_study_minutes_per_day=30,
         market_context=sample_market_context,
     )
 

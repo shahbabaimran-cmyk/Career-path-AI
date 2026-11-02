@@ -37,6 +37,7 @@ def sample_roadmap() -> RoadmapGenerationOutput:
                     "title": "SQL",
                     "skills": [
                         {
+                            "skill_id": "sql",
                             "name": "SQL",
                             "market_skill_id": "sql",
                             "topics": ["Existing introduction", "Existing joins"],

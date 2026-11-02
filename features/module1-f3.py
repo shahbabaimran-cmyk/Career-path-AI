@@ -115,6 +115,8 @@ def adapt_roadmap_to_competency(
     progress fields.
     """
     roadmap = context.roadmap
+    roadmap_id = roadmap.roadmap_id
+    phase_ids = [phase.phase_id for phase in roadmap.phases]
     competencies = _normalized_mapping(context.competency_by_skill)
     requirements = _normalized_mapping(context.required_competency_by_skill)
     learning_steps = _normalized_mapping(context.learning_steps_by_skill)
@@ -183,4 +185,13 @@ def adapt_roadmap_to_competency(
             "Learning topics adapted to supplied competency data."
         )
 
-    return RoadmapGenerationOutput.model_validate(roadmap_data)
+    roadmap_data["roadmap_id"] = roadmap_id
+    for phase_data, phase_id in zip(updated_phases or roadmap_data["phases"], phase_ids):
+        phase_data["phase_id"] = phase_id
+
+    adapted = RoadmapGenerationOutput.model_validate(roadmap_data)
+    if adapted.roadmap_id != roadmap_id:
+        raise RuntimeError("Roadmap adaptation changed the roadmap ID")
+    if [phase.phase_id for phase in adapted.phases] != phase_ids:
+        raise RuntimeError("Roadmap adaptation changed a phase ID")
+    return adapted

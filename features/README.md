@@ -6,7 +6,7 @@ Add a subdirectory for each feature when it needs its own specifications, design
 
 ## Competency adaptation
 
-`module1-f3.py` exposes `CompetencyAdaptationInput` and
+`module1_f3.py` exposes `CompetencyAdaptationInput` and
 `adapt_roadmap_to_competency`. The input accepts an existing
 `RoadmapGenerationOutput`, competency and required-level maps keyed by a
 roadmap skill's `market_skill_id` (preferred) or normalized skill name,
@@ -48,7 +48,7 @@ than a dotted Python import. No end-to-end integration with
 
 ## Study-time adaptation
 
-`module1-f4.py` exposes `StudyTimeAdaptationInput` and
+`module1_f4.py` exposes `StudyTimeAdaptationInput` and
 `adapt_roadmap_to_study_time`. The context takes a validated roadmap, the daily
 study minutes used as the basis for its current phase estimates, and the
 learner's new available minutes. Both minute values use the same 1–1440 range

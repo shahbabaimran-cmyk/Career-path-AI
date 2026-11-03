@@ -9,7 +9,7 @@ from pydantic import ValidationError
 from app.roadmap.schemas import RoadmapGenerationOutput, SkillLevel
 
 
-MODULE_PATH = Path(__file__).resolve().parents[1] / "features" / "module1-f4.py"
+MODULE_PATH = Path(__file__).resolve().parents[1] / "features" / "module1_f4.py"
 SPEC = spec_from_file_location("study_time_adaptation", MODULE_PATH)
 assert SPEC is not None
 assert SPEC.loader is not None
@@ -196,7 +196,7 @@ def test_rejects_study_time_outside_existing_input_limits(
 
 def test_composes_after_competency_adaptation() -> None:
     competency_path = (
-        Path(__file__).resolve().parents[1] / "features" / "module1-f3.py"
+        Path(__file__).resolve().parents[1] / "features" / "module1_f3.py"
     )
     competency_spec = spec_from_file_location(
         "competency_adaptation_for_study_time_test",

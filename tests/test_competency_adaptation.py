@@ -12,7 +12,7 @@ from app.roadmap.schemas import (
 )
 
 
-MODULE_PATH = Path(__file__).resolve().parents[1] / "features" / "module1-f3.py"
+MODULE_PATH = Path(__file__).resolve().parents[1] / "features" / "module1_f3.py"
 SPEC = spec_from_file_location("competency_adaptation", MODULE_PATH)
 assert SPEC is not None
 assert SPEC.loader is not None

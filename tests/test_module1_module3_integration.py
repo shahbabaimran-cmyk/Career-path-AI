@@ -21,7 +21,7 @@ from app.roadmap.schemas import (
 
 
 module1 = importlib.import_module("features.module1_f1")
-MODULE3_PATH = Path(__file__).resolve().parents[1] / "features" / "module1-f3.py"
+MODULE3_PATH = Path(__file__).resolve().parents[1] / "features" / "module1_f3.py"
 SPEC = spec_from_file_location("module1_f3", MODULE3_PATH)
 assert SPEC is not None
 assert SPEC.loader is not None

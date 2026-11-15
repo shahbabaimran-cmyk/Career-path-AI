@@ -1,0 +1,105 @@
+.ambient-background {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: strict;
+}
+
+.ambient-light {
+  position: absolute;
+  width: min(58vw, 820px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: blur(85px);
+  will-change: transform;
+}
+
+.ambient-light-warm {
+  top: -34%;
+  left: 18%;
+  background: radial-gradient(circle, var(--ambient-warm), transparent 68%);
+  animation: ambient-warm-drift 32s ease-in-out infinite alternate;
+}
+
+.ambient-light-cool {
+  right: -24%;
+  bottom: -55%;
+  background: radial-gradient(circle, var(--ambient-cool), transparent 68%);
+  animation: ambient-cool-drift 39s ease-in-out infinite alternate;
+}
+
+.ambient-network {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: var(--ambient-blue);
+  stroke: var(--ambient-blue);
+  stroke-width: 0.75;
+  opacity: 0.22;
+  mask-image: radial-gradient(ellipse at center, #000 0, transparent 76%);
+}
+
+.ambient-network path {
+  fill: none;
+  stroke-dasharray: 4 12;
+  animation: ambient-network-flow 28s linear infinite;
+}
+
+.ambient-particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: var(--ambient-gold);
+  box-shadow: 0 0 9px var(--ambient-gold);
+  opacity: 0;
+  animation: ambient-particle-drift 12s ease-in-out infinite;
+}
+
+.particle-1 { top: 22%; left: 27%; animation-delay: -2s; }
+.particle-2 { top: 47%; left: 82%; animation-delay: -7s; }
+.particle-3 { top: 76%; left: 14%; animation-delay: -5s; }
+.particle-4 { top: 88%; left: 71%; animation-delay: -10s; }
+.particle-5 { top: 12%; left: 63%; animation-delay: -8s; }
+.particle-6 { top: 58%; left: 42%; animation-delay: -3s; }
+
+@keyframes ambient-warm-drift {
+  from { transform: translate3d(-6%, -2%, 0) scale(0.96); }
+  to { transform: translate3d(12%, 9%, 0) scale(1.08); }
+}
+
+@keyframes ambient-cool-drift {
+  from { transform: translate3d(4%, 2%, 0) scale(1.04); }
+  to { transform: translate3d(-12%, -8%, 0) scale(0.94); }
+}
+
+@keyframes ambient-network-flow {
+  to { stroke-dashoffset: -160; }
+}
+
+@keyframes ambient-particle-drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(0.7); opacity: 0; }
+  45% { opacity: 0.32; }
+  70% { transform: translate3d(10px, -15px, 0) scale(1); opacity: 0.16; }
+}
+
+@media (max-width: 700px) {
+  .ambient-network {
+    opacity: 0.12;
+  }
+
+  .ambient-light {
+    filter: blur(64px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ambient-background *,
+  .ambient-background::before,
+  .ambient-background::after {
+    animation: none !important;
+  }
+}

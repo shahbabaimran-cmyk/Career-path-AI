@@ -1,0 +1,232 @@
+.roadmap-history-page {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.roadmap-history-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 4px 0 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.roadmap-history-header h1 {
+  margin: 0 0 8px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  letter-spacing: -0.03em;
+}
+
+.roadmap-history-header p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.82rem;
+}
+
+.history-new-roadmap,
+.history-view-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 7px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-size: 0.74rem;
+  font-weight: 650;
+  transition: background 140ms ease, border-color 140ms ease;
+}
+
+.history-new-roadmap {
+  padding: 9px 13px;
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-bg);
+}
+
+.history-new-roadmap:hover {
+  border-color: var(--color-primary-2);
+  background: var(--color-primary-2);
+}
+
+.roadmap-history-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 28px;
+  padding: 28px 20px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.history-empty-icon,
+.history-item-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  color: var(--color-text-muted);
+  background: var(--color-surface-2);
+}
+
+.history-empty-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+.roadmap-history-empty h2 {
+  margin: 0 0 7px;
+  font-size: 1rem;
+}
+
+.roadmap-history-empty p {
+  margin: 0 0 18px;
+  color: var(--color-text-muted);
+  font-size: 0.79rem;
+}
+
+.history-empty-action {
+  color: var(--color-primary);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.history-empty-action:hover {
+  color: var(--color-text);
+}
+
+.roadmap-history-list {
+  margin-top: 25px;
+}
+
+.history-list-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 11px;
+}
+
+.history-list-heading h2 {
+  margin: 0;
+  font-size: 0.84rem;
+}
+
+.history-list-heading > span {
+  color: var(--color-text-muted);
+  font-size: 0.67rem;
+}
+
+.roadmap-history-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-surface);
+}
+
+.roadmap-history-item + .roadmap-history-item {
+  margin-top: 8px;
+}
+
+.history-item-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 7px;
+}
+
+.history-item-details {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.history-item-details h3 {
+  overflow: hidden;
+  margin: 0 0 4px;
+  font-size: 0.8rem;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.history-item-details p {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: 0.68rem;
+}
+
+.history-view-button {
+  padding: 8px 11px;
+  cursor: pointer;
+}
+
+.history-view-button:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary-glow);
+}
+
+.sidebar-nav-parent {
+  position: relative;
+}
+
+.sidebar-nav-parent > .sidebar-nav-item {
+  padding-right: 36px;
+}
+
+.roadmap-history-toggle {
+  position: absolute;
+  top: 3px;
+  right: 12px;
+  z-index: 1;
+  display: inline-flex;
+  width: 28px;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--color-text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.roadmap-history-toggle:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.sidebar-nav-subitem {
+  margin-left: 28px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  font-size: 0.7rem;
+}
+
+.sidebar-nav-subitem.active {
+  padding-left: 11px;
+}
+
+@media (max-width: 700px) {
+  .roadmap-history-header {
+    align-items: flex-start;
+  }
+
+  .roadmap-history-item {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .roadmap-history-header {
+    flex-direction: column;
+  }
+}

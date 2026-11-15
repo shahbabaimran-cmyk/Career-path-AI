@@ -15,6 +15,7 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+node_modules/
 
 # Test and tooling caches
 .pytest_cache/

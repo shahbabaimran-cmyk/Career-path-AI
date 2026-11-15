@@ -3,8 +3,8 @@
 CareerPath AI is a career-roadmap platform intended to help students develop
 skills that match job-market requirements. The intended architecture and
 current implementation boundary are documented in
-[`docs/architecture.md`](docs/architecture.md); the original nine-slide
-flowchart is in [`docs/`](docs/).
+[`UI/docs/architecture.md`](UI/docs/architecture.md); the original nine-slide
+flowchart is in [`UI/docs/`](UI/docs/).
 
 ## Current milestone
 
@@ -17,6 +17,19 @@ This is not yet a recommendation engine. The repository does not invent job
 requirements or return a static roadmap as if it were market-aligned. Agree on a
 pilot career goal, a market source/skill catalogue, and duration-estimation
 rules before implementing roadmap generation.
+
+## Frontend
+
+The React and Vite application lives in `UI/`. To install dependencies and run
+it locally:
+
+```powershell
+cd UI
+npm install
+npm run dev
+```
+
+Run `npm run build` from `UI/` to create the production build at `UI/dist/`.
 
 ## Requirements
 
@@ -67,7 +80,7 @@ Work on a focused feature branch and open a pull request; do not commit `.env`,
 
 ```powershell
 git switch -c feature/short-description
-git add app tests docs README.md requirements.txt .gitignore .env.example
+git add app tests UI README.md requirements.txt .gitignore .env.example
 git commit -m "Describe the change"
 git push -u origin feature/short-description
 ```
@@ -87,9 +100,17 @@ app/
     schemas.py            Validated roadmap contracts
 tests/
   test_roadmap_schemas.py Offline schema tests
-docs/
-  architecture.md        Flowchart summary, scope, and open decisions
-  CareerPath_AI_Flowchart_Black_Organized_Features.pptx
+UI/
+  index.html              Vite application entry point
+  package.json            Frontend scripts and dependencies
+  package-lock.json       Locked frontend dependencies
+  src/                    React application
+  docs/
+    architecture.md      Flowchart summary, scope, and open decisions
+    CareerPath_AI_Flowchart_Black_Organized_Features.pptx
+  vite.config.js           Vite configuration
+  node_modules/            Installed frontend dependencies (ignored by Git)
+  dist/                    Production build output (ignored by Git)
 requirements.txt
 .env.example
 .gitignore

@@ -68,7 +68,7 @@ The GitHub repository, source code, tests, and project documentation are the sou
 
 Before implementing a feature, the coding agent must:
 1. Inspect current Git status and branch.
-2. Read `README.md`, `AGENTS.md` if present, and relevant files under `docs/`.
+2. Read `README.md`, `AGENTS.md` if present, and relevant files under `UI/docs/`.
 3. Inspect existing schemas, interfaces, tests, and nearby implementation.
 4. Summarize what exists and identify dependencies.
 5. Implement only the assigned feature.
@@ -93,8 +93,8 @@ Never claim tests passed unless they were executed successfully. Keep code begin
 ## Useful project docs
 Inspect the current structure before creating files. Useful docs may include:
 - `AGENTS.md` — persistent coding instructions for AI agents.
-- `docs/ARCHITECTURE.md` — confirmed architecture and data flow.
-- `docs/FEATURES.md` — feature owner, purpose, inputs, outputs, dependencies, acceptance criteria, and tests.
+- `UI/docs/ARCHITECTURE.md` — confirmed architecture and data flow.
+- `UI/docs/FEATURES.md` — feature owner, purpose, inputs, outputs, dependencies, acceptance criteria, and tests.
 - `README.md` — setup instructions and commands.
 
 Do not overwrite existing documentation without reading it first.

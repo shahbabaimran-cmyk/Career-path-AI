@@ -27,6 +27,7 @@ def test_valid_input_is_normalized_and_accepts_future_market_context() -> None:
     payload = valid_input()
     payload["market_context"] = {
         "snapshot_id": "market-2026-10",
+        "target_role": "Data Analyst",
         "required_skills": [
             {
                 "skill_id": "sql",
@@ -78,6 +79,7 @@ def test_valid_output_preserves_market_and_update_provenance() -> None:
                     "title": "Foundations",
                     "skills": [
                         {
+                            "skill_id": "sql",
                             "name": "SQL",
                             "topics": [" SELECT ", " joins "],
                             "prerequisites": [],
@@ -90,7 +92,7 @@ def test_valid_output_preserves_market_and_update_provenance() -> None:
                         {
                             "title": "Query a public dataset",
                             "description": "Build a small analysis and explain the results.",
-                            "related_skills": ["SQL"],
+                            "related_skill_ids": ["sql"],
                         }
                     ],
                 }
@@ -106,7 +108,7 @@ def test_valid_output_preserves_market_and_update_provenance() -> None:
     assert output.based_on_version == 1
     assert output.career_goal_title == "Data Analyst"
     assert output.phases[0].skills[0].topics == ["SELECT", "joins"]
-    assert output.phases[0].portfolio_tasks[0].related_skills == ["SQL"]
+    assert output.phases[0].portfolio_tasks[0].related_skill_ids == ["sql"]
     assert output.market_snapshot_id == "market-2026-10"
 
 
@@ -114,7 +116,7 @@ def test_output_rejects_nonconsecutive_phase_order() -> None:
     phase = RoadmapPhase(
         order=2,
         title="Core skills",
-        skills=[RoadmapSkill(name="SQL", topics=["joins"])],
+        skills=[RoadmapSkill(skill_id="sql", name="SQL", topics=["joins"])],
         estimated_duration_days=14,
     )
 

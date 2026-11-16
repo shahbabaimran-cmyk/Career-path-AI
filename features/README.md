@@ -4,6 +4,36 @@ This directory contains feature-specific documentation and supporting resources 
 
 Add a subdirectory for each feature when it needs its own specifications, design notes, or usage guidance.
 
+## Market-driven roadmap adaptation
+
+`module1_f2.py` exposes `MarketRoadmapAdaptationInput` and
+`adapt_roadmap_to_market`. It compares previous and current `MarketContext`
+records for the same target role. Changed and newly required skills need
+caller-supplied replacement content; market skills no longer required are
+removed. Other roadmap skills, topics, phases, IDs, and learning materials are
+preserved.
+
+The function returns the updated `RoadmapGenerationOutput` together with the
+updated learning-material map. `learning_materials_by_skill_id` contains the
+current resources, assessment definitions, and practice tasks keyed by market
+skill ID. `regenerated_skills_by_market_id` supplies replacement `RoadmapSkill`
+content and its target existing phase for every new or changed market skill.
+Replacement resource IDs must match the skill's `resource_refs`, and each
+resource must include that roadmap skill ID in `skill_ids`. Replacement
+practice tasks are installed as phase portfolio tasks; assessments and
+resources are returned separately because the shared roadmap schema does not
+store those records.
+
+An update creates a new roadmap version, records the current market snapshot,
+and summarizes changed, added, or removed requirements. The adapter rejects
+missing replacement content for affected skills, including dependencies and
+shared practice tasks connected to a removed or changed section. New skills
+must be placed in an existing phase; this adapter does not create phases. It
+does not fetch market data or generate replacement content itself: a market
+intelligence/content-generation caller supplies the snapshots and regenerated
+learning materials. Historical `assessment_evidence_ids` are retained; they
+are evidence references, not assessment definitions returned by this module.
+
 ## Competency adaptation
 
 `module1_f3.py` exposes `CompetencyAdaptationInput` and
@@ -41,9 +71,8 @@ identify completed topics by their text and provide:
   status and persistence.
 
 This module does not assess competency, author learning steps, or retrieve
-learning resources. Because the filename contains a hyphen, consumers must load
-it by path (for example with `importlib.util.spec_from_file_location`) rather
-than a dotted Python import. No end-to-end integration with
+learning resources. It can be imported as `features.module1_f3` when the
+repository root is on `sys.path`. No end-to-end integration with
 `features/module1_f1.py` is implemented.
 
 ## Study-time adaptation
@@ -66,5 +95,5 @@ The current shared output has no per-topic effort, daily schedule, or study-time
 baseline field. Callers must therefore retain and supply the prior daily
 minutes, and this feature adapts phase-level estimates only; it does not assign
 minutes to topics. The adapter does not alter competency adaptation and can be
-applied to its validated output as a separate step. Like the competency module,
-the hyphenated filename should be loaded by path rather than dotted import.
+applied to its validated output as a separate step. It can be imported as
+`features.module1_f4` when the repository root is on `sys.path`.

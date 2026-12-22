@@ -11,7 +11,8 @@ from app.agent_schemas import CareerTrack, YouTubeVideo
 from services.market import transcript_store as store
 from services.market.audio_extraction import extract_audio_chunks
 from services.market.cache import get_cached_market_profile, refresh_cached_market_profile
-from services.market.public_captions import fetch_public_captions
+from services.market.public_captions import CaptionDisabledError, NoCaptionsError, fetch_public_captions
+from services.market.youtube_captions import CaptionSourceError, fetch_authorized_captions
 from services.market.transcript_extraction import extract_learning_module
 from services.market.whisper_transcription import transcribe_audio_chunks
 
@@ -31,13 +32,18 @@ def ffmpeg_whisper_tool(url: str) -> dict:
     with tempfile.TemporaryDirectory() as folder:
         root = Path(folder)
         options = {"format": "bestaudio/best", "outtmpl": str(root / "source.%(ext)s"),
-                   "quiet": True, "noplaylist": True, "max_filesize": 100_000_000}
+                   "quiet": True, "noplaylist": True, "max_filesize": 100_000_000, "socket_timeout": 30, "retries": 3}
         with YoutubeDL(options) as downloader:
             downloader.download([url])
-        source = next(root.glob("source.*"))
+        source = next(root.glob("source.*"), None)
+        if source is None:
+            raise RuntimeError("Audio was not accessible or is larger than 100 MB.")
         chunks = extract_audio_chunks(source, root / "audio", authorized=True)
         result = transcribe_audio_chunks(chunks)
     return {"source": "ffmpeg_whisper", "language": result.language, "segments": result.segments}
+
+
+WANTED, CANDIDATES = 3, 8
 
 
 def search_videos(track: CareerTrack) -> list[YouTubeVideo]:
@@ -46,7 +52,7 @@ def search_videos(track: CareerTrack) -> list[YouTubeVideo]:
 
     topic = "web developer" if track == CareerTrack.WEB_DEVELOPMENT else "machine learning engineer"
     with YoutubeDL({"quiet": True, "extract_flat": True}) as downloader:
-        found = downloader.extract_info(f"ytsearch3:{topic} roadmap skills", download=False)
+        found = downloader.extract_info(f"ytsearch{CANDIDATES}:{topic} roadmap skills", download=False)
     return [
         YouTubeVideo(video_id=item["id"], title=item["title"],
                      channel=item.get("channel") or item.get("uploader") or "Unknown creator",
@@ -68,42 +74,63 @@ def discover(state: State) -> State:
     videos = []
     try:
         profile = get_cached_market_profile(track) or refresh_cached_market_profile(track)
-        videos = profile.youtube_videos[:3]
+        videos = list(profile.youtube_videos)
     except Exception as exc:
         log["Market data"] = f"failed: {exc}"
-    if not videos:
+    if len(videos) < CANDIDATES:
         try:
-            videos = search_videos(track)
+            known = {video.video_id for video in videos}
+            videos += [v for v in search_videos(track) if v.video_id not in known]
         except Exception as exc:
             log["Video search"] = f"failed: {exc}"
     if not videos:
         log.setdefault("Video search", "no videos found")
-    return {"videos": videos, "log": log}
+    return {"videos": videos[:CANDIDATES], "log": log}
+
+
+def _get_transcript(video: YouTubeVideo, allow_download: bool) -> dict:
+    """Try permitted sources in order: owner-authorized captions, public captions, audio."""
+    try:
+        owned = fetch_authorized_captions(video.video_id)
+        return {"source": owned.source, "language": owned.language, "segments": owned.segments}
+    except CaptionSourceError:
+        pass
+    try:
+        return youtube_captions_tool.invoke({"video_id": video.video_id})
+    except (CaptionDisabledError, NoCaptionsError):
+        # Audio is used only when there are no captions, never to get around a block.
+        if not allow_download:
+            raise
+        return ffmpeg_whisper_tool.invoke({"url": str(video.url)})
 
 
 def transcribe(state: State) -> State:
     log = dict(state["log"])
+    ready = []
     for video in state["videos"]:
+        if len(ready) == WANTED:
+            break
         record = store.get_transcript(state["track"], video.video_id)
         if record and record.get("transcript_text"):
             log[video.title] = "transcript already saved"
+            ready.append(video)
             continue
         try:
-            try:
-                data = youtube_captions_tool.invoke({"video_id": video.video_id})
-            except Exception:
-                if not state["allow_download"]:
-                    raise
-                data = ffmpeg_whisper_tool.invoke({"url": str(video.url)})
+            data = _get_transcript(video, state["allow_download"])
             store.save_transcript(
                 state["track"], video, source=data["source"], language=data["language"],
                 transcript_text=" ".join(str(s["text"]) for s in data["segments"]),
                 segments=data["segments"],
             )
             log[video.title] = f"transcribed ({data['source']})"
-        except Exception as exc:  # one bad video must not stop the run
-            log[video.title] = f"failed: {exc}"
-    return {"log": log}
+            ready.append(video)
+        except Exception as exc:  # record it and move to the next candidate
+            status = getattr(exc, "code", "failed")
+            log[video.title] = f"{status}: {exc}"
+            store.save_status(state["track"], video, status=status, error=str(exc))
+    if not ready:
+        log["Result"] = "No transcript was obtained. No video skills were added."
+    return {"log": log, "videos": ready}
 
 
 def extract(state: State) -> State:

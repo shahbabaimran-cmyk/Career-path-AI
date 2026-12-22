@@ -47,7 +47,7 @@ def _groq_chunks(
 
     try:
         model = os.getenv("WHISPER_MODEL", "whisper-large-v3-turbo").strip()
-        client = Groq(api_key=api_key)
+        client = Groq(api_key=api_key, timeout=120, max_retries=3)
         texts: list[str] = []
         segments: list[dict[str, float | str]] = []
         detected_language: str | None = language

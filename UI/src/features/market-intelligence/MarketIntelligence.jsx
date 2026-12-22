@@ -5,6 +5,7 @@ import {
   refreshMarketDataset,
 } from "../../services/agents";
 import MarketVideos from "./MarketVideos";
+import SkillExplorer from "./SkillExplorer";
 import VideoAgent from "../../components/VideoAgent";
 
 import { getMarketRequirementView } from "./marketRequirements";
@@ -150,18 +151,7 @@ export default function MarketIntelligence() {
             Sources: {profile.source_name} · Updated {formatDate(profile.last_successful_collection_at)}
           </div>
 
-          <section className="agent-panel market-requirements">
-            <h2>Required skills across job postings</h2>
-            {requirementView.requiredSkills.length === 0 ? (
-              <div className="agent-muted">No required skills found in the saved postings.</div>
-            ) : (
-              <ul className="market-skill-list">
-                {requirementView.requiredSkills.map((skill) => (
-                  <li key={skill.skill_id}>{skill.name}</li>
-                ))}
-              </ul>
-            )}
-          </section>
+          <SkillExplorer skills={datasetSkills || []} />
 
           {(requirementView.preferredSkills.length > 0
             || requirementView.alternativeSkills.length > 0) && (

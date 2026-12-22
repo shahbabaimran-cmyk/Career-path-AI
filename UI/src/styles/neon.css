@@ -39,3 +39,13 @@
 .phase-card-glow .skill-card-inner{background:#101c48!important;border:1px solid #2b3a80!important;border-radius:12px;padding:14px;color:#e8ecff}
 .phase-card-glow .phase-card-title,.phase-card-glow .skill-name{color:#fff!important}
 .phase-card-glow .skill-id-tag{display:none}
+
+/* calmer, flat finish */
+.neon-hero{background:#111c44;min-height:0}
+.neon-hero::after{display:none}
+.neon-button,.roadmap-agent-page .agent-button,.neon-bar b{background:#4f6bed}
+.app-shell .app-sidebar .sidebar-nav-item.active{background:#1b2656}
+.current .neon-node,.phase-card-glow::before{box-shadow:none}
+.agent-page{max-width:1100px;line-height:1.55}
+.skill-table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.92rem}
+.skill-table th,.skill-table td{text-align:left;padding:10px 8px;border-bottom:1px solid #8884}

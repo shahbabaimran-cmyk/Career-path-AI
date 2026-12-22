@@ -328,3 +328,22 @@ market snapshot identifier and required skills with stable identifiers and
 levels. The output contract includes ordered phases, topic/skill details,
 prerequisites, estimated durations, portfolio tasks, resource references, and
 roadmap-version provenance.
+
+## Video agent setup and run
+
+1. Copy `.env.example` to `.env`. Set `GROQ_API_KEY` (extraction and Whisper) and `RAPIDAPI_API_KEY` (search).
+2. `py -3 -m venv .venv` then `.\\.venv\\Scripts\\python.exe -m pip install -r requirements.txt`
+3. `.\\.venv\\Scripts\\python.exe -m uvicorn app.main:app --reload`
+4. In `UI`: `npm install` then `npm run dev`
+5. Open Market Intelligence and click **Run video agent**, then generate a roadmap.
+
+The agent reads public captions through an unofficial library. Audio download (FFmpeg + Whisper) runs only when you confirm permission. If YouTube blocks the connection, the agent stops and reports it.
+
+## Transcription statuses
+
+Order of sources: owner-authorized captions, public captions, then audio (FFmpeg + Groq Whisper, only with
+permission and only when a video has no captions). Statuses: `ip_blocked`, `captions_disabled`,
+`no_transcript`, `network_error`, `unavailable`, `failed`. A failed video is skipped and the next of up to
+8 candidates is tried until 3 have transcripts. After a block, public captions are not requested for 15 minutes.
+
+Check every stage on your machine: `python check_pipeline.py`

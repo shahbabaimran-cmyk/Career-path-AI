@@ -56,3 +56,7 @@ export function saveRoadmapProgress(roadmapId, completedPhaseIds) {
     throw new Error(`Could not save roadmap progress: ${error.message}`);
   }
 }
+
+export function clearRoadmapProgress() {
+  window.localStorage.removeItem(STORAGE_KEY);
+}

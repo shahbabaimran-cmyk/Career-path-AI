@@ -46,3 +46,7 @@ export function saveRoadmapHistory(roadmap) {
   window.localStorage.setItem(STORAGE_KEY, JSON.stringify(updatedHistory));
   return updatedHistory;
 }
+
+export function clearRoadmapHistory() {
+  window.localStorage.removeItem(STORAGE_KEY);
+}

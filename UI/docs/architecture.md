@@ -87,13 +87,30 @@ validation. This is the smallest useful seam between the future modules:
   reference, and change summary give the future update loop a place to record
   changes without changing the learning-plan shape.
 
-This repository currently implements the schemas and goal-title normalization,
-not market analysis, gap assessment, resource retrieval, or recommendation
-generation. The diagram does not provide a skill catalogue, market-data source,
-duration-estimation rules, or a method for producing reliable learning content.
-Generating a plausible-looking roadmap without those inputs would misrepresent
-market alignment. The actual generation algorithm should be added after the
-team agrees on those dependencies and a pilot career goal.
+The repository includes an initial implementation of the Market Intelligence
+and Assessment agents plus a small supervisor that combines their outputs into
+a roadmap using the shared schemas. The market collector samples public
+Pakistan listings from Mustakbil.com and API.SH's Bayt search, with optional
+LangSearch and the capped Apify Google Search actor. Bayt searches target
+Pakistan postings from the last 30 days and retrieve at most five full
+descriptions per career track per refresh. The documented price is one credit
+per API.SH call. Source URLs and available requirement text are retained;
+search-only excerpts remain unassessed, while full Bayt descriptions are
+attributed to their original listing. The Market Intelligence page shows
+explicitly required skills and extracted requirement text per job, plus
+learning topics from accessible YouTube transcripts; unrelated posting text
+and technology verification are excluded from roadmap selection. The
+assessment is a short screening quiz. Its result is not a certification, and
+the bounded sample is not representative of the whole Pakistani job market.
+
+The supervisor includes only skills explicitly required by sampled postings,
+prioritizes repeated requirements against weaker assessment results, then
+creates a roadmap. Accessible YouTube captions add concise learning topics to
+those required skills; video views and likes do not affect selection, and video
+data is not treated as job demand. Assessment reports persist in a local
+SQLite database, but there is no learner identity or multi-user account system.
+Browser reset clears saved
+onboarding, roadmap history, and progress without deleting shared market data.
 
 ## Confirmed requirements
 
@@ -126,6 +143,9 @@ team agrees on those dependencies and a pilot career goal.
 
 ## Scope boundaries
 
-This foundation does not implement LangGraph, agent workflows, PostgreSQL,
-vector storage, live market scraping, LLM calls, authentication, a frontend,
-deployment, or roadmap generation from inferred market data.
+This MVP does not implement the full LangGraph supervisor, PostgreSQL, vector
+storage, authenticated multi-user learner state, recurring roadmap
+re-assessments, or global market coverage. It does include local assessment
+report persistence and a bounded scheduled market refresh. It uses bounded
+public sources rather than unrestricted scraping and does not infer job demand
+where postings provide no evidence.

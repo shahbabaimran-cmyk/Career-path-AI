@@ -1,0 +1,635 @@
+﻿job_id,job_title,company,location,career_track,posting_date,date_status,source,source_url,collected_at,raw_description
+25c7e0f36b18798a4415613e,"Senior AI/Backend Engineer (Python, ML & DevOps)",Volante,Remote,web_development,,undated,Mustakbil.com,https://www.mustakbil.com/jobs/job/1437332,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 2 Nov 2026Apply by 2 Feb 2027
+Salary
+USD3,000–5,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:5 years
+Career level:Non-managerial
+Shift:Morning shift
+What you’ll be doing
+We are seeking an experienced Senior AI/Backend Engineer based in Pakistan to architect, deploy, and scale robust backend services integrated with modern AI/ML systems.
+Because our core team operates in the United States, significant overlap with US business hours (EST/PST) is required. You will actively participate in daily standups, architectural discussions, sprint demos, and live pair programming. Exceptional, fluent spoken and written English is a strict, non-negotiable requirement.
+Key Responsibilities
+Architect, build, and maintain production-grade backend APIs and microservices.
+Integrate and deploy machine learning models, LLMs, and vector search pipelines into live applications.
+Design CI/CD workflows and manage cloud infrastructure across development, staging, and production environments.
+Optimize latency, throughput, and reliability of high-volume distributed systems.
+Collaborate daily in real-time meetings with US-based product managers, frontend engineers, and stakeholders.
+Required Qualifications
+Experience:5+ years of professional backend engineering experience with hands-on AI/ML integration.
+Communication:Fluent verbal and written English (C1/C2 level). Must articulate technical concepts clearly over live video calls without hesitation.
+Schedule Availability:Able to consistently work during US daytime hours (EST/PST) for team syncs, handoffs, and live reviews.
+Backend:Advanced proficiency in Python (FastAPI, Django, Flask) or modern Go/Node.js.
+AI / ML:Practical experience with LLM orchestration (LangChain, LlamaIndex), foundational APIs, embeddings, and vector databases (Pinecone, Weaviate, pgvector, or Milvus).
+DevOps & Cloud:Hands-on experience with Docker, Kubernetes, CI/CD pipelines (GitHub Actions, GitLab CI), and major cloud platforms (AWS, GCP, or Azure).
+Databases:Deep knowledge of PostgreSQL, Redis, and schema design for transactional and analytical workloads.
+System Design:Solid understanding of event-driven architectures (Kafka, RabbitMQ), RESTful design, and gRPC.
+Preferred Qualifications
+Experience deploying self-hosted open-source models (vLLM, Ollama, Triton Inference Server).
+Familiarity with infrastructure-as-code tools (Terraform, Pulumi).
+Prior track record working remotely with US-based engineering teams.
+What We Offer
+Competitive salary benchmarked to top-tier international remote rates (paid in USD).
+100% remote working environment.
+Paid annual leave and national holidays.
+Hardware/workspace setup allowance.
+Clear career progression paths in a fast-paced environment.
+What we’re looking for
+Strong professional Python development skills, including experience building backend services and APIs.
+Practical understanding of machine-learning concepts and experience integrating models or AI services into software products.
+Ability to write maintainable, tested code and troubleshoot complex application or production issues.
+Experience with relational or NoSQL databases, data handling, and service-to-service integrations.
+Working knowledge of DevOps practices such as CI/CD, automated testing, containers, deployment, and monitoring.
+Familiarity with cloud infrastructure and infrastructure-as-code concepts is beneficial.
+Sound understanding of API design, security, performance, observability, and software architecture.
+Clear communication, collaborative problem-solving, and the ability to take ownership of work through delivery.
+Education
+Bachelor’s degree in Computer Science, Engineering, or a related field, or equivalent professional experience. Demonstrated senior-level experience developing Python backend systems and delivering machine-learning or AI-enabled software in production; relevant cloud, ML, or DevOps certifications are beneficial.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+Volante
+Azusa, United StatesVerified
+Follow
+Employee reviews"
+cf8f4550f7c31f2591f2eb31,AI/ML Engineer,Talentral,Remote,ml_ai_engineering,,undated,Mustakbil.com,https://www.mustakbil.com/jobs/job/1439068,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 4 Dec 2026Apply by 4 Mar 2027
+Salary
+USD3,000–8,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:5 years
+Career level:Non-managerial
+Shift:Morning shift
+What you’ll be doing
+Talentral is seeking an experienced AI/ML Engineer to deliver machine learning and generative AI solutions for client projects. The role involves collaborating with U.S.-based clients and distributed teams to translate business requirements into reliable, production-ready systems. The source describes remote work, while the employer-selected work arrangement is not remote.
+Responsibilities
+Design, develop, train, evaluate, and deploy machine learning models and scalable pipelines.
+Build predictive models, intelligent automation, and generative AI or LLM-powered applications.
+Perform data preprocessing, feature engineering, model optimization, and performance evaluation.
+Develop APIs and backend services, and implement model monitoring and continuous improvement.
+Collaborate with clients, data scientists, data engineers, and software teams to deliver AI solutions.
+Maintain the scalability, reliability, security, and maintainability of deployed systems.
+This mid-level position offers exposure to enterprise AI/ML projects across machine learning, LLMs, agentic AI, and cloud technologies.
+What we’re looking for
+At least 3 years of hands-on AI/ML engineering experience, with strong Python and software engineering fundamentals.
+Machine learning algorithms, model development, training, evaluation, optimization, and MLOps fundamentals.
+Scikit-learn, Pandas, NumPy, SQL, and data preprocessing and feature engineering.
+Experience with PyTorch or TensorFlow, plus REST APIs and FastAPI or Flask.
+Familiarity with AWS, Azure, or GCP; Docker, Git, CI/CD, and ML deployment pipelines.
+Strong spoken and written English, client-facing communication, problem-solving, and ownership.
+Ability to work effectively in Agile, distributed teams and translate business needs into practical solutions.
+Preferred:generative AI, LLMs, RAG, vector databases, AI agents, LangChain, LangGraph, LlamaIndex, NLP, Hugging Face, LLM APIs, MLflow, Kubeflow, Airflow, Spark, Kubernetes, or LLM evaluation and fine-tuning.
+Education
+Bachelor's degree in Computer Science, Artificial Intelligence, Data Science, Engineering, or a related field, or equivalent practical experience. AWS, Google Cloud, or Azure AI/ML certifications are advantageous.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+Talentral
+Computer Software ·Atlanta, United StatesVerified
+Follow
+Talentral
+Our Mission To enable our members to maximize their career potential through personal branding and showcasing their expertise and accomplishments. The old-fashioned resume is inadequate in today’s online world; Talentral represents The End of Resume…
+Employee reviews"
+c6ffbd309541a0500f583dba,AI Engineer,OpenMind,Remote,ml_ai_engineering,,undated,Mustakbil.com,https://www.mustakbil.com/jobs/job/1437638,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 9 Nov 2026Apply by 9 Feb 2027
+Salary
+PKR150,000–220,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:3 years
+Career level:Non-managerial
+Shift:Morning shift
+What you’ll be doing
+OpenMind is seeking an AI Engineer to develop and integrate intelligent systems for its products and internal workflows. Based in Islamabad, this role is suited to an engineer who can turn machine-learning concepts into reliable, maintainable software and collaborate closely with product and engineering teams.
+Responsibilities include:
+Design, implement, test, and deploy machine-learning and generative AI features.
+Prepare datasets, build data pipelines, and evaluate model quality against practical requirements.
+Integrate models and AI services into applications through well-designed APIs and software components.
+Monitor deployed solutions, investigate errors or performance issues, and improve accuracy, reliability, and efficiency.
+Document technical decisions and collaborate with colleagues to scope and deliver user-focused solutions.
+This is a full-time remote position for candidates based in Pakistan, with Islamabad as the listed employer location. The role offers the opportunity to contribute across the AI development lifecycle, from experimentation and prototyping through production deployment and ongoing improvement.
+What we’re looking for
+Practical experience developing machine-learning or AI applications, including model evaluation and deployment.
+Proficiency in Python and familiarity with relevant libraries and frameworks such as PyTorch, TensorFlow, or scikit-learn.
+Understanding of data preparation, feature engineering, model validation, and common evaluation metrics.
+Ability to work with APIs, databases, version control, and production software development practices.
+Knowledge of generative AI concepts, large language models, or retrieval-augmented generation is beneficial.
+Strong analytical troubleshooting skills and the ability to communicate technical findings clearly.
+Commitment to writing readable, tested code and maintaining secure, dependable AI solutions.
+Education
+Bachelor’s degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related discipline (i.e. Economics, Statistics or Mathematics); equivalent practical experience worked on multiple kind of data, developing and deploying AI or machine-learning software will also be considered.
+Perks and benefits
+Communication
+Leaves
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+OpenMind
+Islamabad, PakistanVerified
+Follow
+Employee reviews"
+bddee0e6690dd6da08459113,Padel Computer Vision Engineer,Sports Vector,Islamabad,ml_ai_engineering,2026-12-20,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/padel-computer-vision-engineer-5519791/,2026-12-22T03:40:22.123713+00:00,"Sports Vector is hiring a computer vision engineer to speed up and keep refining our padel analytics: ball tracking, player tracking, shot detection and automatic scoring from a single camera. You don't need years of experience. We want someone energetic, quick to learn and ready to go from day one.
+About Sports Vector
+Sports Vector builds AI and computer vision tools for teams, coaches and athletes. We are based in Qatar and incubated at QSTP, and we were one of 20 companies (from about 200 applicants) awarded a QRDI Small Business Innovation Grant. Crictier, our cricket platform, is deployed and revenue-generating, and has supported Pakistan Super League franchises, the Qatar national team and Pakistan's men's and women's national teams. Padel Connect turns club court cameras into automatic match reports for players and coaches, and we are growing it through our partnership with Aspire. Our approach is single-camera: conventional tracking systems need up to six synchronised cameras, and we want the same insight from one camera a club can actually install.
+The role
+You will work on our padel computer vision with the founders: making it faster, making it more accurate and adding new features like automatic scoring. You'll train models, test them on real club footage and see your work reach players quickly.
+Location: Islamabad or Lahore, Pakistan. Full-time.
+Key responsibilities
+• Automatic scoring: turn hits and bounces into points, games and sets, so a match scores itself
+• Speed: make processing faster and cheaper, and move towards near-real-time
+• Ball tracking: follow a small, fast ball through the glass, the net and the players
+• Player tracking: keep all four players' identities steady for a whole match
+• Shot recognition: detect and classify shots, from forehands and volleys to bandejas, viboras and smashes
+• Wall and glass play: understand shots played off the back and side glass
+• New courts: make calibration and tracking work across different clubs, cameras and lighting
+• Data: label footage, build datasets and test every change against real matches
+Life at Sports Vector
+• We ship. Small team, short loop. An idea on Monday can be in front of a coach by Friday.
+• We measure, and we're honest about it. Every model is tested against real labelled footage.
+• We stay close to the game, building with players, coaches, academies, franchises and national teams.
+• We build with AI. We use Claude and modern AI coding tools every day, and we expect you to as well.
+• We work across sports and borders: cricket, padel and more, with a team across Qatar and Pakistan.
+Why join
+• Real users and a real partner: your work reaches padel players and coaches through Padel Connect and Aspire
+• Learn fast on hard, real computer vision problems, working directly with the founders
+• Small team, short loop from idea to production
+• Room to grow as padel and the team grow
+How to apply
+Apply through Bayt with your CV and one computer vision project you're proud of (a GitHub repo, a university project, a demo video or a write-up). Tell us in a few lines how you would track a padel ball through the back glass and the net. We read every application and reply to all of them. If there's a fit, we'll set up a short technical conversation. The final step is an onsite day where you work on a small project, talk through ideas and meet the team.
+Skills
+• No minimum experience: fresh graduates are welcome
+• Solid Python, and some hands-on computer vision or deep learning (PyTorch, OpenCV, YOLO or similar) from university, a job or your own projects
+• Uses Claude Code, Cursor and other AI coding tools properly, to move fast without losing quality
+• High energy and a bias to action; ready to start building from week one
+• Learns quickly and isn't put off by problems they haven't solved before
+• Checks results with real numbers, not just how a video looks
+• Nice to have: plays or follows padel or other racket sports; object detection, tracking or pose estimation projects; camera calibration or homography; Kaggle, hackathons or open-source CV work; Docker, cloud GPUs or deploying models to edge devices"
+00e7e9d0254b02933d2f6e44,Associate Software Engineer,Softpers Interactive,Lahore,web_development,2026-12-18,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/associate-software-engineer-75703288/,2026-12-22T03:40:22.123713+00:00,"Company Description
+Softpers Interactive is a full service IT Company that synchronizes people, processes, and technology in the smartest way possible. Our global clientele ranges from startups to SMBs to fortune 50 companies and we not only help them grow but also make sure that the implementation of our technology solutions is seamless, pain-free and result driven.
+Job Description
+Role Overview
+We're looking for an Associate Software Engineer to join our full-stack development team. You'll work across multiple technology stacks, contribute to AI-powered applications, and collaborate with experienced developers on diverse client projects.
+Responsibilities
+• Work with AI code agents and integrate LLM-powered features into applications
+• Develop and maintain web applications using Python, Node.js, React, Next.js, and Laravel
+• Write clean, maintainable, and well-documented code
+• Collaborate with team members on architecture decisions and code reviews
+• Debug and troubleshoot issues across the full stack
+• Participate in client meetings and communicate technical concepts clearly
+• Contribute to continuous improvement of development practices
+Qualifications
+Technical Skills
+• Proficiency in Python and Node.js for backend development
+• Experience with React and Next.js for frontend development
+• Working knowledge of Laravel/PHP (Optional)
+• Familiarity with AI code agents (GitHub Copilot, Cursor, Claude, or similar tools)
+• Strong understanding of programming fundamentals, data structures, and algorithms
+• Experience with REST APIs and database management
+Qualifications
+• Bachelor's degree in Computer Science or related field preferred (FAST NUCES, COMSAT, NUST and PUCIT)
+• Minimum 6 months of professional or internship experience in software development
+• Strong logical thinking and problem-solving abilities
+Communication
+• Excellent English communication skills, both written and verbal
+• Ability to articulate technical concepts to both technical and non-technical stakeholders
+Additional Information
+What We Offer
+• Competitive salary of PKR 80,000/month
+• Opportunity to work on diverse projects across multiple industries
+• Exposure to modern technologies and AI-driven development
+• Mentorship from experienced developers
+• Growth-oriented environment with learning opportunities
+Timing: 2 PM-11 PM"
+8e10d6f4128a27f4e0db6237,Senior Software Engineer,Pavago,Unspecified,web_development,2026-12-18,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/senior-software-engineer-75704007/,2026-12-22T03:40:22.123713+00:00,"Senior Software Engineer Position Type: Full-Time | Remote Working Hours: U.
+S. Business Hours About the Role We are looking for a Senior Software Engineer with strong full-stack development experience to build, improve, and maintain reliable software products.
+The ideal candidate should be comfortable working across the frontend and backend, developing APIs, working with databases, and supporting cloud-based applications.
+You will work closely with engineering and cross-functional teams to build scalable, high-quality solutions and improve existing systems.
+Responsibilities Develop and maintain scalable full-stack applications across frontend and backend.
+Build user-facing features using React, JavaScript, and TypeScript .
+Develop and integrate REST APIs and GraphQL using modern backend technologies.
+Work with databases and cloud platforms such as AWS, Azure, or Google Cloud .
+Build and maintain Docker-based applications and CI/CD pipelines .
+Improve application performance, scalability, security, and reliability .
+Write clean, maintainable, and well-tested code while participating in code reviews.
+Troubleshoot technical issues and identify effective solutions.
+Collaborate with product, design, QA, and engineering teams to deliver high-quality solutions.
+Contribute to system architecture, technical decisions, and process improvements.
+Mentor junior developers and support technical knowledge sharing when needed.
+Required Experience & Skills 5+ years of professional software engineering experience.
+Strong experience with React, JavaScript, and TypeScript .
+Strong backend development experience with Node.
+js, Python, Java, .
+NET, or similar technologies .
+Experience developing and integrating REST APIs and/or GraphQL .
+Experience working with relational and/or NoSQL databases.
+Experience building and supporting production software applications.
+Experience with at least one major cloud platform: AWS, Azure, or Google Cloud .
+Experience with Docker and CI/CD processes.
+Strong understanding of software development, debugging, testing, and code quality.
+Experience working with Agile/Scrum or similar development processes.
+Strong problem-solving and communication skills.
+Ability to work independently in a remote environment.
+Availability during U.
+S. business hours .
+Interview Process AI Screening Intro Video Client Interview Offer Stage"
+2cbcdfa2e4db8f76a06157d8,Senior Full Stack Software Engineer,Pavago,Unspecified,web_development,2026-12-18,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/senior-full-stack-software-engineer-75703955/,2026-12-22T03:40:22.123713+00:00,"Senior Full Stack Software Engineer (React, Node.
+js, Cloud & Infrastructure) – Remote React | Node.
+js | TypeScript | AWS | Kubernetes | Full Stack Engineering Position Type: Full-Time, Remote Working Hours: U.
+S. Client Business Hours (with flexibility for sprint planning, deployments, and on-call support) About the Role At Pavago, we’re hiring on behalf of one of our clients for a Senior Full Stack Software Engineer to build, scale, and maintain modern web applications and the cloud infrastructure that powers them.
+This is a highly technical, hands-on engineering role focused on: Full-stack application development Cloud infrastructure System architecture CI/CD automation Performance optimization Platform reliability You’ll work across the entire technology stack—from front-end interfaces to back-end services, cloud infrastructure, and deployment pipelines—while helping shape engineering best practices and mentoring fellow developers.
+If you enjoy building scalable products, solving complex technical challenges, and balancing rapid delivery with engineering excellence, this role is a strong fit.
+What You’ll Own Full Stack Application Development Design, build, and maintain modern web applications.
+Develop responsive user interfaces using: React Angular Vue.
+js Build reusable components and scalable front-end architecture.
+Translate Figma and Sketch designs into production-ready applications.
+Optimize applications for performance, accessibility, and responsiveness.
+Backend Development & APIs Develop RESTful and GraphQL APIs using: Node.
+js Python (Django, Flask, FastAPI) Java Design secure authentication and authorization systems.
+Build scalable business logic and third-party integrations.
+Design and optimize relational and NoSQL databases including: PostgreSQL MySQL MongoDB Cloud Infrastructure & DevOps Deploy and manage applications on: AWS Google Cloud Platform (GCP) Microsoft Azure Build and maintain CI/CD pipelines using: GitHub Actions Jenkins CircleCI Manage containerized applications using: Docker Kubernetes Support cloud-native infrastructure and deployment automation.
+Testing & Engineering Quality Write and maintain: Unit tests Integration tests End-to-end tests Utilize testing frameworks such as: Jest Mocha PyTest Cypress Maintain high code quality through peer reviews and engineering best practices.
+Troubleshoot production issues and optimize application performance.
+Monitoring, Security & Reliability Monitor systems using: Datadog New Relic Grafana Prometheus Implement logging, alerting, and observability best practices.
+Apply secure coding standards aligned with OWASP guidelines.
+Support compliance with standards such as: GDPR SOC 2 HIPAA Improve system uptime, resiliency, and disaster recovery readiness.
+Technical Leadership Collaborate with Product Managers, Designers, and Engineers to deliver scalable solutions.
+Lead architecture discussions and technical planning.
+Mentor junior and mid-level engineers through reviews, pairing, and coaching.
+Contribute to engineering standards, documentation, and long-term technical roadmaps.
+Requirements Must-Have Qualifications 5+ years of professional full-stack software engineering experience.
+Strong proficiency with: JavaScript TypeScript React Node.
+js Experience building production-grade APIs and scalable applications.
+Hands-on experience with: PostgreSQL MySQL MongoDB Cloud deployment experience using: AWS GCP Azure Strong understanding of: Git workflows CI/CD pipelines Software architecture Excellent debugging, optimization, and troubleshooting skills.
+Strong written and verbal English communication skills.
+Nice to Have Experience leading architecture reviews and technical design sessions.
+Experience with Infrastructure as Code (IaC): Terraform Pulumi CloudFormation Experience building: SaaS platforms High-traffic applications Familiarity with: Kubernetes Microservices Event-driven architecture Serverless computing Experience with observability, cloud cost optimization, and distributed systems.
+What Makes You a Strong Fit You think end-to-end and can own features from design through deployment.
+You enjoy solving infrastructure and scalability challenges.
+You balance rapid execution with maintainable architecture.
+You communicate technical concepts clearly.
+You proactively improve engineering standards and system reliability.
+You enjoy mentoring engineers and strengthening engineering culture.
+What a Typical Day Looks Like Participate in sprint planning and engineering standups.
+Build new full-stack features.
+Review pull requests and mentor engineers.
+Debug production issues and optimize application performance.
+Collaborate with Product and Design teams.
+Deploy updates through CI/CD pipelines.
+Monitor infrastructure health and resolve issues.
+Contribute to architecture planning and long-term platform improvements.
+In short: You build scalable, secure, and reliable software while helping shape the technical direction of the engineering team.
+Key Metrics for Success (KPIs) Timely delivery of high-quality features Application uptime of 99.
+9% or higher High code quality and maintainability Automated test coverage of 80% or greater Reduced technical debt Fast resolution of production incidents Positive engineering collaboration and mentorship Why Join Us?
+Own end-to-end product development and infrastructure.
+Work on modern cloud-native technologies.
+Influence architecture and engineering best practices.
+Collaborate with experienced product and engineering teams.
+Fully remote role with long-term career growth.
+Opportunity to grow into: Staff Engineer Engineering Manager Solutions Architect Principal Engineer Interview Process Initial Phone Screen Video Interview with Pavago Recruiter Technical Assessment (Full Stack Exercise or Architecture Case Study) Client Interview(s) with Engineering Team Offer & Background Verification What Happens After You Apply Right after you apply, you’ll receive an email invitation from Spark Hire to record your Intro Video .
+This short, self-recorded video is the final step that completes your application and can be recorded whenever it’s convenient for you.
+Instead of repeating yourself across multiple screening calls, you’ll introduce yourself once, and your video will be shared with the hiring team.
+This helps hiring managers evaluate your communication style early, making future interviews more meaningful and reducing unnecessary interview rounds.
+Don’t overthink it—you can record your video as many times as you’d like before submitting it.
+Only your final submission will be reviewed.
+Please keep an eye on both your inbox and spam folder for your Spark Hire invitation after submitting your application.
+Apply Now If you’re a Senior Full Stack Software Engineer who enjoys building scalable applications, modern cloud infrastructure, and high-quality software while mentoring others and solving complex technical challenges, we’d love to hear from you."
+fd5dab35d7e5d49ca3ac0337,Full Stack Developer,Cyient,Hyderabad,web_development,2026-12-18,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/full-stack-developer-75698267/,2026-12-22T03:40:22.123713+00:00,"Key Responsibilities· Develop responsive, accessible front-end applications using React, JavaScript/TypeScript, HTML5, and CSS3.
+· Design and implement secure REST APIs and backend services using ASP.NET Core/C# and Node.js.
+· Build reusable components, maintain clean architecture, and participate in code reviews and technical design discussions.
+· Integrate applications with relational databases such as SQL Server or PostgreSQL; write efficient queries and optimize performance.
+· Implement authentication and authorization using OAuth 2.0, OpenID Connect, and role-based access controls.
+· Write unit and integration tests, troubleshoot production issues, and improve application reliability and observability.
+· Collaborate with business analysts, UI/UX designers, QA, DevOps, and product stakeholders in Agile delivery cycles.
+Required Skills and Experience· 5–8 years of professional software development experience, including production full-stack web applications.
+· Strong React experience with hooks, state management, component design, routing, and API integration.
+· Proficiency in C#, ASP.NET Core/Web API, and building services with Node.js (Express or equivalent).
+· Strong knowledge of JavaScript/TypeScript, asynchronous programming, REST, JSON, and HTTP fundamentals.
+· Experience with SQL databases, data modeling, query optimization, and ORM tools such as Entity Framework Core.
+· Familiarity with Git, automated testing, debugging, CI/CD, and secure coding practices.
+· Ability to own features end-to-end and communicate technical decisions clearly."
+199afa4eb8221028c6086b48,Senior AI / ML Engineer,Orvenzo Tech Solutions,Remote,ml_ai_engineering,2026-12-17,within_window,Mustakbil.com,https://www.mustakbil.com/jobs/job/1439794,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+Night shift
+5 openings
+More jobsRemoteComputer SoftwarePakistan
+Posted 4 days ago, on 17 Dec 2026Apply by 18 Mar 2027
+Salary
+Not disclosed
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:5 years
+Career level:Non-managerial
+Shift:Night shift
+What you’ll be doing
+About Orvenzo Tech Solutions
+Orvenzo Tech Solutions embeds top senior engineers into fast-growing US and Canadian engineering teams as dedicated, full-time team members. We offer long-term, stable remote engagements with competitive monthly compensation paid in USD/CAD.
+The Role:
+Build production AI systems that work reliably for real users, not demos.
+You Will:
+Build retrieval-augmented generation (RAG) systems and vector search
+Build multi-agent and LLM workflows and evaluate their quality
+Fine-tune and deploy models, and run machine learning operations (MLOps)
+Work with the client's engineers to take AI features into production
+Engagement Details:
+Location: 100% Remote (Pakistan)
+Schedule: Full-time (40 hours/week) with full overlap during North American business hours (EST/PST)
+Compensation: Competitive monthly retainer paid in USD/CAD.
+What we’re looking for
+You Have:
+5+ years of software, data, or ML engineering, with production AI or ML work
+Strong Python and experience with a modern ML or LLM stack
+Experience deploying and monitoring models or AI systems
+Clear written and spoken English
+Nice to Have:
+Experience with vector databases, PyTorch or TensorFlow, and cloud ML platforms
+Education
+Bachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, Software Engineering, or a related technical field (or equivalent hands-on production engineering experience); Minimum 5 years of professional software, data, or ML engineering experience with deployed AI/LLM systems in production; Proven track record shipping RAG pipelines, LLM workflows, and scalable Python services for international teams; Availability to work full-time (40 hours/week) overlapping North American business hours (EST/PST)
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+Orvenzo Tech Solutions
+Mississauga, CanadaVerified
+Follow
+About us
+Orvenzo Tech Solutions is a Canadian company that places senior engineers with software teams in the United States and Canada. We are building a network of strong engineers. When a client needs a role you fit, we introduce you, you interview with…
+Employee reviews"
+c4801795fc7bdaef06768cb0,Forward Deployed Engineer (AI),Flankwell,Remote,ml_ai_engineering,2026-12-17,within_window,Mustakbil.com,https://www.mustakbil.com/jobs/job/1439727,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Temporary
+On rotation
+2 openings
+More jobsRemoteComputer SoftwarePakistan
+Posted 4 days ago, on 17 Dec 2026Apply by 16 Mar 2027
+Salary
+PKR600,000–850,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:5 years
+Career level:Non-managerial
+Shift:On rotation
+What you’ll be doing
+Flankwell is a new company headquartered in Texas. We're building a team of forward deployed engineers in Pakistan who help AI product companies in North America and the Gulf get their products live inside their customers' systems.
+The role
+A forward deployed engineer does two jobs: builds the software and works directly with the customer who uses it. You will:
+Run discovery calls and agree what “live” means
+Build LLM applications, retrieval and agents, with tests that show they work
+Connect them to the customer's cloud, sign-in and older systems
+Explain tradeoffs in plain English, and handle changes calmly
+Take the work to launch, then hand it over with clear documentation
+Where we are, honestly
+We don't have a client yet, and we're choosing our first engineers now. Paid client work starts with the first client, and engineers who pass our vetting are offered it before anyone new. We can't promise a start date.
+Pay
+PKR 600,000 to 850,000 a month for full-time client work, depending on experience. Pay is for client work only, so there is no pay between clients, and part-time work is paid in proportion.
+Hours
+You work the client's hours, and time is tracked. For a US client, that usually means evenings and nights in Pakistan.
+What you need
+5 or more years in production software engineering; at least one AI or LLM system shipped to real users; direct work with customers or business users; strong Python or TypeScript, and experience with AWS, Google Cloud or Azure; clear spoken and written English.
+How we choose
+Five written questions, a 20-minute call, then four weeks of part-time assessment built on real work: an AI build (up to 6 hours), a system design (about 4 hours), a client simulation (up to 10 hours) and references. The assessment is part of our interview process, so it isn't paid. You never pay us anything, and you get feedback whatever the result. We use AI tools to organise applications, and a person makes every decision.
+What we’re looking for
+Python or TypeScript
+LLM applications
+RAG
+AI agents
+AWS, Google Cloud or Azure
+API integration
+Customer communication
+Clear English
+5 or more years in production software engineering
+At least one AI or LLM system shipped to real users
+Direct work with customers or business users
+Education
+5 or more years in production software engineering; at least one AI or LLM system shipped to real users; direct work with customers or business users; strong Python or TypeScript, and experience with AWS, Google Cloud or Azure; clear spoken and written English.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+Flankwell
+Computer Software ·Texas City, United StatesVerified
+Follow
+About us
+Flankwell supplies complete forward deployed engineers (FDEs) to AI product companies, consultancies and staffing partners. An FDE is half engineer and half consultant. They build production AI inside your customer’s stack, and they run the room…
+Employee reviews"
+6d03a9d486e90d5059de166b,"Software Engineer III - JavaFullStack, React, AWS",JP Morgan Chase,Hyderabad,web_development,2026-12-16,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/software-engineer-iii-javafullstack-react-aws-75701311/,2026-12-22T03:40:22.123713+00:00,"We have an exciting and rewarding opportunity for you to take your software engineering career to the next level.
+As a Software Engineer III at JPMorganChase within the Auto Finance you serve as a seasoned member of an agile team to design and deliver trusted market-leading technology products in a secure, stable, and scalable way. You are responsible for carrying out critical technology solutions across multiple technical areas within various business functions in support of the firm’s business objectives.
+Job responsibilities
+• Executes software solutions, design, development, and technical troubleshooting with ability to think beyond routine or conventional approaches to build solutions or breakdown technical problems
+• Creates secure and high-quality production code and maintains algorithms that run synchronously with appropriate systems
+• Leverages enterprise-authorized AI coding assist tools within the work environment to improve code quality, delivery speed, and productivity across complex deliverables (e.g., code generation/refactoring, unit test creation, documentation), while validating outputs through peer review, automated testing, and secure coding standards; contributes learnings and reusable patterns to improve broader team effectiveness.
+• Applies knowledge of tools within the Software Development Life Cycle toolchain, including enterprise-authorized AI-assisted development and automation capabilities, to improve the value realized by automation.
+• Produces architecture and design artifacts for complex applications while being accountable for ensuring design constraints are met by software code development
+• Gathers, analyzes, synthesizes, and develops visualizations and reporting from large, diverse data sets in service of continuous improvement of software applications and systems
+• Proactively identifies hidden problems and patterns in data and uses these insights to drive improvements to coding hygiene and system architecture
+• Full-Stack Feature Delivery: Design, build, and deploy high-performance web applications using React for the front end and Java for the back end.
+• API & Microservices Architecture: Design, build, and maintain secure, scalable RESTful or GraphQL APIs and microservices in Java
+Required qualifications, capabilities, and skills
+• Formal training or certification on software engineering concepts and 5+ years applied experience
+• Hands-on practical experience in system design, application development, testing, and operational stability
+• Front-End Mastery: Extensive experience with React.js, TypeScript/JavaScript, HTML5, CSS3, and modern frontend build tools.
+• Back-End Expertise: Robust background in Java, including framework proficiency with Spring Boot, Spring Security, and Hibernate
+• AI & Engineering Acumen: Proven experience connecting applications to AI APIs, prompt engineering, fine-tuning, or working with orchestration frameworks
+• Data Systems: Experience designing schemas for both traditional relational SQL/NoSQL databases and vector search indexing.
+Soft Skills & Collaboration: Agile/Scrum/Kanban team experience, Git version control expertise, and a passion for staying on the cutting edge of AI advancements
+• Understanding of application resiliency. Proficiency in automation and continuous delivery methods.
+Proficient in all aspects of the Software Development Life Cycle. Advanced understanding of agile methodologies such as CI/CD, Application Resiliency, and Security.
+• Demonstrated proficiency in software applications and technical processes within a technical discipline (e.g., cloud, artificial intelligence, machine learning, mobile, etc.). Emerging knowledge of software applications and technical processes within a technical discipline (e.g., cloud, artificial intelligence, machine learning, mobile, etc.)
+• Hands-on experience using enterprise-authorized AI-assisted software development tools within the work environment (e.g., for coding, test creation, troubleshooting, or documentation) with demonstrated ability to critically evaluate, validate, and refine AI-generated outputs for correctness, performance, and security.
+• Understanding of responsible AI use in engineering workflows, including data sensitivity considerations, secure handling of inputs/outputs, and adherence to resiliency and security expectations; ability to guide peers on safe and effective usage within team practices.
+Preferred qualifications, capabilities, and skills
+• Familiarity with modern front-end technologies
+• Exposure to Python"
+93b089258ed59a5788e3e9d6,"Full-Stack Developer (WordPress, PHP & AI Automation) - Remote",DSRPT UG,Remote,web_development,2026-12-12,within_window,Mustakbil.com,https://www.mustakbil.com/jobs/job/1439524,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Part-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 9 days ago, on 12 Dec 2026Apply by 31 Jan 2027
+Salary
+PKR1,200–1,400a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:3 years
+Career level:Non-managerial
+Shift:Morning shift
+What you’ll be doing
+DSRPT is an independent academic publisher based in Berlin, Germany. We’re hiring a Full-Stack Developer (WordPress, PHP & AI Automation) to help our four journals publish research faster and improve the quality of peer review.
+Fully remote · 20 hours per week · €1,200–€1,400 per month. We’d like to move to full-time quickly if it’s a good fit on both sides.
+You’ll maintain our WordPress sites and help decide how we run our journals as we grow. Today, we use Open Journal Systems (OJS) alongside tools we’ve built ourselves. Working directly with the founders and editors, you’ll decide which parts to extend, connect, or replace as we bring manuscript submission, reviewer assignment, peer review, and publication into one platform. Your changes will need to preserve existing article links, DOIs, and indexing.
+You’ll also build on our AI tools to help editors find suitable reviewers, spot stalled manuscripts, and manage author outreach. Editors retain responsibility for editorial decisions. This role will suit you if you enjoy both sides of development: fixing a live PHP issue yourself and making the case for how a system should work long term.
+What we’re looking for
+PHP and WordPress: custom development, plugins, themes, and troubleshooting live sites.
+Full-stack development: JavaScript, HTML/CSS, SQL, REST APIs, and Git.
+Software architecture: relational database design, authentication, role-based access, and secure integrations.
+AI automation: building and testing workflows with LLM APIs or automation tools, including error handling and human review.
+Clear written English and the ability to explain technical trade-offs to nontechnical colleagues.
+Education
+At least 3 years of professional web development experience. Experience independently building, deploying, and maintaining a production web application. At least one WordPress/PHP project and one AI or automation project where you can explain what you personally built, why you chose that approach, and how you knew it worked. Experience with OJS, Python, data migrations, document processing, or academic publishing platforms is a plus.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+DSRPT UG
+Publishing ·Berlin, GermanyVerified
+Follow
+About us
+DSRPT is a young, independent academic publisher based in Berlin, Germany. We publish the Journal of Circular Economy, the Journal of Sustainability, the Public Policy Journal, and the Business Administration Journal. Our goal is to publish rigorous…
+Employee reviews"
+8ec6a145f0ff21b2376d95ec,Unity Developer - REMOTE,DSA,Remote,web_development,2026-12-12,within_window,Mustakbil.com,https://www.mustakbil.com/jobs/job/1439508,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 9 days ago, on 12 Dec 2026Apply by 12 Mar 2027
+Salary
+PKR30,000–60,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:2 years
+Career level:Non-managerial
+Shift:Morning shift
+What you’ll be doing
+DSA is seeking a Unity Developer to build and maintain interactive applications and games. This remote-friendly role is listed for Lahore, Pakistan, and offers the opportunity to contribute across the development lifecycle, from implementing gameplay features to testing and refinement.
+Responsibilities
+Develop, maintain, and optimize interactive experiences using Unity and C#.
+Translate product requirements and creative concepts into reliable, responsive features.
+Build gameplay systems, user interfaces, and reusable components while keeping code organized and maintainable.
+Profile performance, diagnose defects, and improve application stability across target platforms.
+Collaborate with design, art, and engineering colleagues to integrate assets and deliver milestones.
+Participate in code reviews, testing, documentation, and ongoing feature improvements.
+The successful candidate will bring sound programming fundamentals, practical Unity development ability, and a collaborative approach to delivering polished software.
+What we’re looking for
+Practical experience developing projects with Unity and C#.
+Strong understanding of object-oriented programming, data structures, and maintainable code design.
+Ability to implement gameplay logic, user interfaces, input handling, and scene or asset workflows.
+Experience debugging, profiling, and optimizing performance in real-time applications.
+Familiarity with version control, preferably Git, and collaborative development practices.
+Ability to test features systematically and resolve issues across supported platforms.
+Clear communication, thoughtful problem-solving, and effective collaboration with multidisciplinary teams.
+Education
+Bachelor's degree in Computer Science, Software Engineering, Game Development, or a related discipline, or equivalent practical experience building and maintaining Unity applications. A portfolio or examples of completed Unity projects are beneficial.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+DSA
+Berlin, GermanyVerified
+Follow
+Employee reviews"
+dba80e812cd0ce640691f8ab,Senior AI-ML Data Scientist,Strategic Systems International,Lahore,ml_ai_engineering,2026-12-11,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/senior-ai-ml-data-scientist-75634321/,2026-12-22T03:40:22.123713+00:00,"• Job Openings
+• Senior AI-ML Data Scientist
+• Apply To Position
+• Use My Indeed Resume
+• Apply Using LinkedIn
+Senior AI-ML Data Scientist
+Job Summary
+We are seeking a Senior AI/ML Data Scientist to own model and agent behavior end to end - from problem framing and algorithm selection through fine-tuning, retrieval design, agentic orchestration, evaluation, and production serving.
+This is a hands-on role for someone with genuine depth in machine learning and statistics who is equally comfortable designing an experiment, reading an attention implementation, and shipping the result behind a latency budget. We are particularly interested in candidates who think carefully about agent memory - what an agent should retain, in what form, and how retention is grounded in a governed data warehouse rather than an undifferentiated vector blob.
+This role partners closely with the AI Data Engineer, who owns the warehouse, pipelines, and index infrastructure. The boundary: they own the pipeline, the schema, and the guarantees; you own the algorithm, the prompt, and the evaluation.
+Required Qualifications
+5–10+ years in ML/AI engineering, data science, or related technical roles, with proven experience deploying models at scale in production (LLM, CV, NLP, or multimodal).
+ML depth: substantive command of machine learning algorithms and neural network theory -optimization, regularization, attention mechanisms, tokenization, embeddings, and model internals.
+Statistics: rigorous grounding in inference, experimental design, and data analysis.
+Frameworks: PyTorch (primary), plus TensorFlow or JAX; the Hugging Face ecosystem (Transformers, Datasets, TRL).
+Python: expert-level, production-grade. Strong SQL for analysis against a dimensional warehouse.
+Agentic systems: production experience with LangChain/LangGraph or equivalent, and a well considered position on agent memory architecture.
+Knowledge graphs: hands-on ontology design and graph-based reasoning.
+Cloud: expert-level deployment of AI workloads on AWS, Azure, or GCP, including GPU provisioning, cost optimization, containerization, and CI/CD.
+Experience with experiment tracking and model lifecycle tooling (MLflow, Weights & Biases).
+Preferred Qualifications
+Direct experience implementing CoALA or a comparable cognitive architecture (SOAR, ACT R, or a documented in-house framework) in a shipped agent system.
+GPU acceleration internals: CUDA, TensorRT, cuBLAS.
+Production experience with vLLM, NVIDIA Triton, Ray Serve/Ray Train, DeepSpeed, or FSDP.
+Experience with AI security, governance, and compliance frameworks.
+Track record of contributing to open-source AI frameworks, or published research.
+Ability to lead technical discovery phases and client-facing AI workshops.
+Familiarity with lakehouse table formats (Iceberg, Delta Lake) sufficient to collaborate credibly with data engineering.
+• Apply To Position
+• Use My Indeed Resume
+• Apply Using LinkedIn"
+3d86bbbc876aa7661b9521bf,Senior Computer Vision Engineer,tkxel,Lahore,ml_ai_engineering,2026-12-11,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/senior-computer-vision-engineer-75629400/,2026-12-22T03:40:22.123713+00:00,"We are looking for a Senior Computer Vision Engineer who can take a model from research to a high-throughput, multi-stream production pipeline, and who is excited about bringing vision-language models into video analytics.
+Key Responsibilities
+• Design, train, fine-tune, and evaluate deep learning models for object detection, instance and semantic segmentation, classification, and re-identification on real-world CCTV footage.
+• Apply classical computer vision techniques (image filtering, feature extraction, background subtraction, optical flow, camera geometry, calibration) where they outperform or complement deep learning.
+• Build and optimize real-time, multi-camera video analytics pipelines on GStreamer and NVIDIA DeepStream, including writing custom GStreamer plugins and DeepStream parsers and probes in C/C++.
+• Optimize models for edge and server inference using TensorRT, ONNX, quantization (FP16/INT8), and batching, and profile pipelines for latency, throughput, and GPU utilization.
+• Integrate LLMs and VLMs into the platform for use cases such as video question answering, natural-language search, scene description, event summarization, and automated data labeling.
+• Deploy and serve open-source LLMs and VLMs (for example Qwen-VL, LLaVA, Llama, Mistral) on local GPU machines using vLLM, Ollama, llama.cpp, TensorRT-LLM, or NVIDIA Triton.
+• Develop video action and activity recognition capabilities (for example loitering, fighting, falls, intrusion, safety violations) on top of detection and tracking outputs.
+• Build data pipelines for collecting, curating, annotating, and versioning video datasets, and define evaluation metrics and benchmarks for each model.
+• Collaborate with backend, product, and DevOps teams to ship features into Visionwerk and into client deployments.
+• Review code, mentor junior engineers, and contribute to technical direction and architecture decisions for the platform.
+•"
+1ccce5a51d2687758d34dabc,Data Science Operations / ML Ops Engineer,Cyberbit,Unspecified,ml_ai_engineering,2026-12-10,within_window,Bayt via API.SH,https://www.bayt.com/en/pakistan/jobs/data-science-operations-ml-ops-engineer-75612654/,2026-12-22T03:40:22.123713+00:00,"About the JobJoin our Team – Your career journey starts here – not just a job, but a future.
+Our Potential OpportunityINTECH Automation Intelligence is seeking a Data Science Operations / MLOps Engineer to join our Quality Assurance & Release Management team. This role is pivotal in ensuring the operational health, reliability, and performance of deployed Data Science and Machine Learning solutions across industries such as Oil & Gas, Petrochemicals, Utilities, and Manufacturing. You will help maintain production ML solutions, proactively identify issues, and drive continuous improvements to ensure business continuity and operational excellence.
+Our Digital Solutions are a testament to our dedication to driving innovation and optimizing industrial processes, reflecting our focus on excellence, reliability, and overcoming industry challenges.
+What You’ll Lead and Deliver
+• Monitor production ML solutions, pipelines, APIs, scheduled jobs, and model performance to ensure service health and reliability.
+• Maintain operational dashboards, alerts, logs, and health checks to identify and resolve issues proactively.
+• Manage production incidents, perform root-cause analysis, coordinate recovery, and implement corrective and preventive actions.
+• Monitor data quality, model performance, data and model drift, pipeline failures, and endpoint availability.
+• Coordinate model retraining, validation, deployment, rollback, and retirement activities based on operational requirements.
+• Ensure production updates follow approved CI/CD pipelines, version control, testing, and release procedures.
+• Optimize pipeline execution, resource utilization, and operational processes while automating repetitive support activities.
+• Support production-readiness reviews, operational handovers, and knowledge transfer from delivery teams.
+• Maintain runbooks, operational documentation, recovery procedures, and service-health reports.
+• Collaborate with Data Science, Data Engineering, DevOps, Infrastructure, and business teams to ensure reliable production operations."
+93af8bca9f443fc97713bced,Senior ML Engineer / AI Tech Lead,IQ Vector AI,Remote,ml_ai_engineering,2026-12-08,within_window,Mustakbil.com,https://www.mustakbil.com/jobs/job/1438914,2026-12-22T03:40:22.123713+00:00,"Fully remote · applicants in Pakistan
+Full-time
+More jobsRemoteComputer SoftwarePakistan
+Posted 13 days ago, on 8 Dec 2026Apply by 2 Mar 2027
+Salary
+USD3,000–5,000a month
+Apply nowSave for later
+Free to apply. Only this employer sees your application.
+The essentials
+Experience:4 years
+Career level:Manager
+Shift:Morning shift
+What you’ll be doing
+About Us
+We are building an AI venture studio developing several B2B products in parallel (intelligent data and talent analytics, omnichannel AI communication systems, and automated commercial pipelines). We already have a fast-moving core team of engineers building with AI-native workflows and are expanding across multiple product tracks.
+The Mission
+We are looking for a hands-on Senior ML Engineer / AI Tech Lead to relieve the founders of daily code checking and technical supervision — turning fast prototypes across several products into reliable production software while mentoring our existing and newly hired engineers.
+Key Responsibilities
+Engineering Supervision & Mentorship:Guide current and incoming developers across backend/data, AI agents, and product delivery tracks — unblocking complex problems and raising engineering discipline.
+Code & Architecture Reviews:Own pull-request reviews and technical quality gates across multiple repositories, with sharp focus on catching silent ML bugs, data leakage, SQL/concurrency issues, and subtle LLM coding mistakes before production.
+Pragmatic ML / AI System Design:Design scoring, RAG, and agentic pipelines with clear evaluation metrics and tight unit economics (latency, accuracy, token spend).
+Technical Hiring:Conduct technical evaluations and live interviews as the studio expands.
+Requirements
+4+ years of production ML / AI experience taking models, data pipelines, and LLM systems to real-world production.
+Leadership & Review Track Record:Prior experience mentoring junior/mid developers and running constructive, high-bar code reviews.
+Core Stack:Strong production Python, solid SQL (schema design, indexing, transactions, query optimization), rock-solid ML fundamentals (leakage, calibration, imbalanced metrics), and LLM/RAG orchestration.
+Communication:Fluent English (B2+/C1); Russian is a plus for coordinating across parts of the team.
+Studio Velocity:Ready for a fast, high-ownership startup pace with short feedback loops and zero corporate bureaucracy.
+What We Offer
+Direct collaboration with the founders with zero management layers and fast decision-making.
+Real ownership over engineering culture, code quality, and architecture across multiple B2B products.
+100% remote work from anywhere, flexible hours, and competitive compensation (USD / EUR / USDT).
+What we’re looking for
+Python
+SQL
+Machine Learning
+LLM
+RAG
+AI Agents
+Code Review
+Technical Leadership
+MLOps
+PyTorch
+Education
+Bachelor's or Master's in Computer Science, Machine Learning, Mathematics, or equivalent 4+ years production ML/AI engineering experience.
+Never pay to apply, train or get hired.
+Report this jobAdd Mustakbil to your Googlefavorites(opens in a new tab)
+About the employer
+IQ Vector AI
+Nicosia, CyprusVerified
+Follow
+Employee reviews"

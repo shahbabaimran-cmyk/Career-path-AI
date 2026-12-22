@@ -1,2 +1,7 @@
-import { LearningResources as ComingSoon } from "../comingSoon";
-export default function LearningResources() { return <ComingSoon />; }
+export default function LearningResources() {
+  return (
+    <main className="agent-page">
+      <h1>Learning resources</h1>
+    </main>
+  );
+}

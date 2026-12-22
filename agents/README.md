@@ -1,15 +1,11 @@
 # Agent modules
 
-The architecture flowchart names these future modules, coordinated by the
-LangGraph Supervisor:
+This package contains the three agent modules:
 
-- Assessment Agent
-- Market Intelligence Agent
-- Skill-Gap Agent
-- Resource / RAG Agent
-- Dynamic Roadmap Agent
-- Project / Portfolio Module
+- `assessment.py` provides the onboarding competency check.
+- `market_intelligence.py` combines Pakistan job data with technical-source checks.
+- `supervisor.py` combines assessment and market evidence to build a roadmap.
 
-These modules are not implemented yet. Add each implementation here when its
-inputs, outputs, and workflow responsibilities are agreed; keep shared request
-and response contracts in `app/`.
+Search/video adapters and supporting scraper, cache, and scheduler code live in
+`services/market/`.
+Shared request and response contracts remain in `app/`.

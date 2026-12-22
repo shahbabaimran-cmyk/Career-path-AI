@@ -9,6 +9,7 @@ import "../../styles/roadmapProgress.css";
 
 export default function RoadmapResult({
   roadmap,
+  prioritizationNote,
   onReset,
   onResetLabel = "Edit Parameters & Regenerate",
   historyError,
@@ -31,6 +32,12 @@ export default function RoadmapResult({
     market_snapshot_id,
   } = roadmap;
   const completed = new Set(completedPhaseIds);
+  const skillNames = new Map(
+    phases.flatMap((phase) => phase.skills || []).map((skill) => [
+      skill.skill_id,
+      skill.name,
+    ]),
+  );
 
   const totalDays = phases.reduce((sum, p) => sum + (p.estimated_duration_days || 0), 0);
   const totalSkills = phases.reduce((sum, p) => sum + (p.skills?.length || 0), 0);
@@ -92,6 +99,12 @@ export default function RoadmapResult({
         {change_summary && (
           <div className="result-change-banner">
             <span>{change_summary}</span>
+          </div>
+        )}
+
+        {prioritizationNote && (
+          <div className="result-change-banner">
+            <span>{prioritizationNote}</span>
           </div>
         )}
 
@@ -179,7 +192,11 @@ export default function RoadmapResult({
                       {skill.prerequisites?.length > 0 && (
                         <div className="skill-prereqs-tag">
                           <span className="prereq-title">Prerequisites:</span>
-                          <span className="prereq-items">{skill.prerequisites.join(", ")}</span>
+                          <span className="prereq-items">
+                            {skill.prerequisites
+                              .map((skillId) => skillNames.get(skillId) || skillId)
+                              .join(", ")}
+                          </span>
                         </div>
                       )}
 

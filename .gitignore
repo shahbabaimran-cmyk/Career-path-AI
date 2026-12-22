@@ -34,3 +34,9 @@ Thumbs.db
 # MCP files
 
 .mcp.json
+
+# Local agent assessment state
+/data/agent_state.sqlite3
+/data/youtube_transcripts.sqlite3
+/data/youtube_oauth.sqlite3
+/data/market_intelligence/pakistan_market.sqlite3

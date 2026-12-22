@@ -1,0 +1,1 @@
+FFmpeg if captions are not available else we use captions for transcription 

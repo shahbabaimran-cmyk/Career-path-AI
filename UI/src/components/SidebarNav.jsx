@@ -6,7 +6,7 @@ const GROUPS = [
   {
     title: "Core Suite",
     items: [
-      { to: "/", label: "Overview", icon: "compass", active: true },
+      { to: "/", label: "Home", icon: "compass", active: true },
       { to: "/roadmap", label: "Dynamic Roadmap Generator", icon: "map" },
     ],
   },
@@ -14,8 +14,8 @@ const GROUPS = [
     title: "Career Intelligence",
     items: [
       { to: "/market", label: "Market Intelligence", icon: "trendingUp" },
-      { to: "/assessment", label: "Skill Assessment", icon: "checkCircle" },
       { to: "/resources", label: "Learning Resources", icon: "bookOpen" },
+      { to: "/assessment", label: "Assessments", icon: "compass" },
       { to: "/progress", label: "Progress Tracking", icon: "chart" },
     ],
   },
@@ -113,7 +113,7 @@ export function SidebarNav({ hasRoadmapHistory = false }) {
                   key={item.to}
                   to={item.to}
                   className={({ isActive }) =>
-                    isActive ? "sidebar-nav-item active" : "sidebar-nav-item soon"
+                    isActive ? "sidebar-nav-item active" : "sidebar-nav-item"
                   }
                 >
                   <span className="nav-icon">

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { Icon } from "./Icons";
 
-export function MainHeader() {
+export function MainHeader({ onboardingRequired = false }) {
   const [alertsOpen, setAlertsOpen] = useState(false);
 
   return (
@@ -22,52 +22,56 @@ export function MainHeader() {
           </Link>
         </div>
 
-        <nav className="header-primary-nav" aria-label="Main">
-          <NavLink to="/" end className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
-            Apps
-          </NavLink>
-          <NavLink to="/roadmap" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
-            Your roadmap
-          </NavLink>
-          <NavLink to="/resources" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
-            Explore
-          </NavLink>
-          <NavLink to="/market" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
-            Market
-          </NavLink>
-        </nav>
+        {!onboardingRequired && (
+          <nav className="header-primary-nav" aria-label="Main">
+            <NavLink to="/" end className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
+              Apps
+            </NavLink>
+            <NavLink to="/roadmap" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
+              Your roadmap
+            </NavLink>
+            <NavLink to="/resources" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
+              Explore
+            </NavLink>
+            <NavLink to="/market" className={({ isActive }) => isActive ? "header-nav-link active" : "header-nav-link"}>
+              Market
+            </NavLink>
+          </nav>
+        )}
 
-        <div className="header-right">
-          <div className="header-alert-wrap">
-            <button
-              type="button"
-              className="header-icon-btn"
-              aria-label="Alerts"
-              aria-expanded={alertsOpen}
-              aria-controls="header-alert-panel"
-              title="Alerts"
-              onClick={() => setAlertsOpen((open) => !open)}
+        {!onboardingRequired && (
+          <div className="header-right">
+            <div className="header-alert-wrap">
+              <button
+                type="button"
+                className="header-icon-btn"
+                aria-label="Alerts"
+                aria-expanded={alertsOpen}
+                aria-controls="header-alert-panel"
+                title="Alerts"
+                onClick={() => setAlertsOpen((open) => !open)}
+              >
+                <Icon name="bell" size={18} />
+              </button>
+              {alertsOpen && (
+                <div className="header-alert-panel" id="header-alert-panel" role="status">
+                  <strong>You’re all caught up</strong>
+                  <p>Updates about your career journey will appear here.</p>
+                </div>
+              )}
+            </div>
+            <Link
+              to="/settings"
+              className="header-profile-link"
+              aria-label="Profile and workspace settings"
+              title="Profile and workspace settings"
             >
-              <Icon name="bell" size={18} />
-            </button>
-            {alertsOpen && (
-              <div className="header-alert-panel" id="header-alert-panel" role="status">
-                <strong>You’re all caught up</strong>
-                <p>Updates about your career journey will appear here.</p>
-              </div>
-            )}
+              <span className="header-profile-avatar" aria-hidden="true">
+                <Icon name="user" size={18} />
+              </span>
+            </Link>
           </div>
-          <Link
-            to="/settings"
-            className="header-profile-link"
-            aria-label="Profile and workspace settings"
-            title="Profile and workspace settings"
-          >
-            <span className="header-profile-avatar" aria-hidden="true">
-              <Icon name="user" size={18} />
-            </span>
-          </Link>
-        </div>
+        )}
       </div>
     </header>
   );
